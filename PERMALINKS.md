@@ -5,13 +5,13 @@ Postfiatd repository: `https://github.com/postfiatorg/postfiatd`
 
 ## Pack publication (filled at publish time)
 
-- Pack repository URL: `<PACK_REPO_URL>`
-- Pack commit: `<PACK_COMMIT>`
-- Landing page URL: `<PACK_PAGES_URL>`
-- CI run URL: `<CI_RUN_URL>`
+- Pack repository URL: `https://github.com/araupooo/postfiatd-peer-network-agent-integration`
+- Pack commit: `acad564ef90938a1b094a8a3dc36cee6c06f9f92`
+- Landing page URL: `https://araupooo.github.io/postfiatd-peer-network-agent-integration/`
+- CI run URL: `https://github.com/araupooo/postfiatd-peer-network-agent-integration/actions/runs/48989771402`
 
 Pack-file permalink template:
-`<PACK_REPO_URL>/blob/<PACK_COMMIT>/<path>` (raw logs: replace
+`https://github.com/araupooo/postfiatd-peer-network-agent-integration/blob/acad564ef90938a1b094a8a3dc36cee6c06f9f92/<path>` (raw logs: replace
 `/blob/` with `/raw/`). Files: README.md, architecture-report.md,
 peer-message-inventory.md, rpc-method-inventory.md,
 claim-evidence-index.md, PERMALINKS.md, fresh-clone-repro.md,

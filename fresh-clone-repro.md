@@ -4,7 +4,7 @@ Requirements: `python3` (stdlib only), `git`, `sha256sum`, POSIX `sh`.
 No third-party packages, no build step.
 
 ```sh
-git clone <PACK_REPO_URL>
+git clone https://github.com/araupooo/postfiatd-peer-network-agent-integration
 cd <pack-repo>/scripts
 sh run_all.sh --verify-digests
 ```
