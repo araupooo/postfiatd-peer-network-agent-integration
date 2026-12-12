@@ -1,0 +1,1187 @@
+{
+  "peer_messages": [
+    {
+      "compressible": true,
+      "dispatch_line": 407,
+      "enum_line": 7,
+      "handler_line": 1128,
+      "name": "mtMANIFESTS",
+      "purpose": "Validator manifest propagation",
+      "tm_line": 43,
+      "tm_message": "TMManifests",
+      "value": 2,
+      "wire_name": "manifests"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 411,
+      "enum_line": 8,
+      "handler_line": 1159,
+      "name": "mtPING",
+      "purpose": "Peer liveness ping/pong",
+      "tm_line": 293,
+      "tm_message": "TMPing",
+      "value": 3,
+      "wire_name": "ping"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 415,
+      "enum_line": 9,
+      "handler_line": 1196,
+      "name": "mtCLUSTER",
+      "purpose": "Cluster node load/status exchange",
+      "tm_line": 69,
+      "tm_message": "TMCluster",
+      "value": 5,
+      "wire_name": "cluster"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 419,
+      "enum_line": 10,
+      "handler_line": 1268,
+      "name": "mtENDPOINTS",
+      "purpose": "Peer endpoint gossip for discovery",
+      "tm_line": 200,
+      "tm_message": "TMEndpoints",
+      "value": 15,
+      "wire_name": "endpoints"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 423,
+      "enum_line": 11,
+      "handler_line": 1325,
+      "name": "mtTRANSACTION",
+      "purpose": "Single transaction relay",
+      "tm_line": 99,
+      "tm_message": "TMTransaction",
+      "value": 30,
+      "wire_name": "tx"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 427,
+      "enum_line": 12,
+      "handler_line": 1472,
+      "name": "mtGET_LEDGER",
+      "purpose": "Request ledger data by hash/sequence",
+      "tm_line": 267,
+      "tm_message": "TMGetLedger",
+      "value": 31,
+      "wire_name": "get_ledger"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 431,
+      "enum_line": 13,
+      "handler_line": 1694,
+      "name": "mtLEDGER_DATA",
+      "purpose": "Ledger data response / share",
+      "tm_line": 284,
+      "tm_message": "TMLedgerData",
+      "value": 32,
+      "wire_name": "ledger_data"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 435,
+      "enum_line": 14,
+      "handler_line": 1785,
+      "name": "mtPROPOSE_LEDGER",
+      "purpose": "Consensus proposal (TMProposeSet)",
+      "tm_line": 137,
+      "tm_message": "TMProposeSet",
+      "value": 33,
+      "wire_name": "propose"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 439,
+      "enum_line": 15,
+      "handler_line": 1906,
+      "name": "mtSTATUS_CHANGE",
+      "purpose": "Peer node status change notice",
+      "tm_line": 125,
+      "tm_message": "TMStatusChange",
+      "value": 34,
+      "wire_name": "status"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 443,
+      "enum_line": 16,
+      "handler_line": 2122,
+      "name": "mtHAVE_SET",
+      "purpose": "Transaction-set availability notice",
+      "tm_line": 160,
+      "tm_message": "TMHaveTransactionSet",
+      "value": 35,
+      "wire_name": "have_set"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 447,
+      "enum_line": 17,
+      "handler_line": 2437,
+      "name": "mtVALIDATION",
+      "purpose": "Validator validation relay",
+      "tm_line": 188,
+      "tm_message": "TMValidation",
+      "value": 41,
+      "wire_name": "validation"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 459,
+      "enum_line": 18,
+      "handler_line": 2577,
+      "name": "mtGET_OBJECTS",
+      "purpose": "Object-by-hash query/reply exchange (TMGetObjectByHash)",
+      "tm_line": 225,
+      "tm_message": "TMGetObjectByHash",
+      "value": 42,
+      "wire_name": "get_objects"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 451,
+      "enum_line": 19,
+      "handler_line": 2368,
+      "name": "mtVALIDATORLIST",
+      "purpose": "Validator list propagation",
+      "tm_line": 166,
+      "tm_message": "TMValidatorList",
+      "value": 54,
+      "wire_name": "validator_list"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 471,
+      "enum_line": 20,
+      "handler_line": 2829,
+      "name": "mtSQUELCH",
+      "purpose": "Reduce-relay squelch request for a validator",
+      "tm_line": 304,
+      "tm_message": "TMSquelch",
+      "value": 55,
+      "wire_name": "squelch"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 455,
+      "enum_line": 21,
+      "handler_line": 2397,
+      "name": "mtVALIDATORLISTCOLLECTION",
+      "purpose": "Validator list collection (v2 propagation)",
+      "tm_line": 181,
+      "tm_message": "TMValidatorListCollection",
+      "value": 56,
+      "wire_name": "validator_list_collection"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 475,
+      "enum_line": 22,
+      "handler_line": 1568,
+      "name": "mtPROOF_PATH_REQ",
+      "purpose": "Ledger proof-path request",
+      "tm_line": 315,
+      "tm_message": "TMProofPathRequest",
+      "value": 57,
+      "wire_name": "proof_path_request"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 479,
+      "enum_line": 23,
+      "handler_line": 1607,
+      "name": "mtPROOF_PATH_RESPONSE",
+      "purpose": "Ledger proof-path response",
+      "tm_line": 321,
+      "tm_message": "TMProofPathResponse",
+      "value": 58,
+      "wire_name": "proof_path_response"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 483,
+      "enum_line": 24,
+      "handler_line": 1631,
+      "name": "mtREPLAY_DELTA_REQ",
+      "purpose": "Ledger replay delta request",
+      "tm_line": 330,
+      "tm_message": "TMReplayDeltaRequest",
+      "value": 59,
+      "wire_name": "replay_delta_request"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 487,
+      "enum_line": 25,
+      "handler_line": 1670,
+      "name": "mtREPLAY_DELTA_RESPONSE",
+      "purpose": "Ledger replay delta response",
+      "tm_line": 334,
+      "tm_message": "TMReplayDeltaResponse",
+      "value": 60,
+      "wire_name": "replay_delta_response"
+    },
+    {
+      "compressible": false,
+      "dispatch_line": 463,
+      "enum_line": 26,
+      "handler_line": 2736,
+      "name": "mtHAVE_TRANSACTIONS",
+      "purpose": "Transaction-hash availability notice (reduce-relay)",
+      "tm_line": 341,
+      "tm_message": "TMHaveTransactions",
+      "value": 63,
+      "wire_name": "have_transactions"
+    },
+    {
+      "compressible": true,
+      "dispatch_line": 467,
+      "enum_line": 27,
+      "handler_line": 2805,
+      "name": "mtTRANSACTIONS",
+      "purpose": "Batched transaction relay (reduce-relay)",
+      "tm_line": 106,
+      "tm_message": "TMTransactions",
+      "value": 64,
+      "wire_name": "transactions"
+    }
+  ],
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "rpc_methods": [
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountChannels",
+      "line": 92,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_channels",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountCurrencies",
+      "line": 87,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_currencies",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountInfo",
+      "line": 86,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_info",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountLines",
+      "line": 91,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_lines",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountNFTs",
+      "line": 93,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_nfts",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountObjects",
+      "line": 94,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_objects",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountOffers",
+      "line": 95,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_offers",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAccountTxJson",
+      "line": 96,
+      "max_api": null,
+      "min_api": null,
+      "name": "account_tx",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doAMMInfo",
+      "line": 97,
+      "max_api": null,
+      "min_api": null,
+      "name": "amm_info",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doBlackList",
+      "line": 98,
+      "max_api": null,
+      "min_api": null,
+      "name": "blacklist",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doBookChanges",
+      "line": 99,
+      "max_api": null,
+      "min_api": null,
+      "name": "book_changes",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doBookOffers",
+      "line": 100,
+      "max_api": null,
+      "min_api": null,
+      "name": "book_offers",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doCanDelete",
+      "line": 101,
+      "max_api": null,
+      "min_api": null,
+      "name": "can_delete",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doChannelAuthorize",
+      "line": 102,
+      "max_api": null,
+      "min_api": null,
+      "name": "channel_authorize",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doChannelVerify",
+      "line": 103,
+      "max_api": null,
+      "min_api": null,
+      "name": "channel_verify",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doConnect",
+      "line": 104,
+      "max_api": null,
+      "min_api": null,
+      "name": "connect",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doConsensusInfo",
+      "line": 105,
+      "max_api": null,
+      "min_api": null,
+      "name": "consensus_info",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doDepositAuthorized",
+      "line": 106,
+      "max_api": null,
+      "min_api": null,
+      "name": "deposit_authorized",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doExclusionInfo",
+      "line": 110,
+      "max_api": null,
+      "min_api": null,
+      "name": "exclusion_info",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doFeature",
+      "line": 111,
+      "max_api": null,
+      "min_api": null,
+      "name": "feature",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doFee",
+      "line": 112,
+      "max_api": null,
+      "min_api": null,
+      "name": "fee",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doFetchInfo",
+      "line": 113,
+      "max_api": null,
+      "min_api": null,
+      "name": "fetch_info",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doGatewayBalances",
+      "line": 114,
+      "max_api": null,
+      "min_api": null,
+      "name": "gateway_balances",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doGetAggregatePrice",
+      "line": 116,
+      "max_api": null,
+      "min_api": null,
+      "name": "get_aggregate_price",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doGetCounts",
+      "line": 115,
+      "max_api": null,
+      "min_api": null,
+      "name": "get_counts",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "LedgerHandler",
+      "line": 63,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger",
+      "registration": "addHandler",
+      "role": "USER",
+      "source": "src/xrpld/rpc/handlers/LedgerHandler.h"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doLedgerAccept",
+      "line": 120,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_accept",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_NETWORK_CONNECTION",
+      "handler": "doLedgerCleaner",
+      "line": 124,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_cleaner",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CLOSED_LEDGER",
+      "handler": "doLedgerClosed",
+      "line": 128,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_closed",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doLedgerCurrent",
+      "line": 129,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_current",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doLedgerData",
+      "line": 133,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_data",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doLedgerEntry",
+      "line": 134,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_entry",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doLedgerHeader",
+      "line": 135,
+      "max_api": 1,
+      "min_api": 1,
+      "name": "ledger_header",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doLedgerRequest",
+      "line": 136,
+      "max_api": null,
+      "min_api": null,
+      "name": "ledger_request",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doLogLevel",
+      "line": 137,
+      "max_api": null,
+      "min_api": null,
+      "name": "log_level",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doLogRotate",
+      "line": 138,
+      "max_api": null,
+      "min_api": null,
+      "name": "logrotate",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doManifest",
+      "line": 139,
+      "max_api": null,
+      "min_api": null,
+      "name": "manifest",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doNFTBuyOffers",
+      "line": 140,
+      "max_api": null,
+      "min_api": null,
+      "name": "nft_buy_offers",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doNFTSellOffers",
+      "line": 141,
+      "max_api": null,
+      "min_api": null,
+      "name": "nft_sell_offers",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doNoRippleCheck",
+      "line": 142,
+      "max_api": null,
+      "min_api": null,
+      "name": "noripple_check",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doOwnerInfo",
+      "line": 143,
+      "max_api": null,
+      "min_api": null,
+      "name": "owner_info",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doPathFind",
+      "line": 145,
+      "max_api": null,
+      "min_api": null,
+      "name": "path_find",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doPeerReservationsAdd",
+      "line": 151,
+      "max_api": null,
+      "min_api": null,
+      "name": "peer_reservations_add",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doPeerReservationsDel",
+      "line": 155,
+      "max_api": null,
+      "min_api": null,
+      "name": "peer_reservations_del",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doPeerReservationsList",
+      "line": 159,
+      "max_api": null,
+      "min_api": null,
+      "name": "peer_reservations_list",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doPeers",
+      "line": 144,
+      "max_api": null,
+      "min_api": null,
+      "name": "peers",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doPing",
+      "line": 146,
+      "max_api": null,
+      "min_api": null,
+      "name": "ping",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doPrint",
+      "line": 147,
+      "max_api": null,
+      "min_api": null,
+      "name": "print",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doRandom",
+      "line": 150,
+      "max_api": null,
+      "min_api": null,
+      "name": "random",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doRipplePathFind",
+      "line": 163,
+      "max_api": null,
+      "min_api": null,
+      "name": "ripple_path_find",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doServerDefinitions",
+      "line": 164,
+      "max_api": null,
+      "min_api": null,
+      "name": "server_definitions",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doServerInfo",
+      "line": 168,
+      "max_api": null,
+      "min_api": null,
+      "name": "server_info",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doServerState",
+      "line": 169,
+      "max_api": null,
+      "min_api": null,
+      "name": "server_state",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doSign",
+      "line": 170,
+      "max_api": null,
+      "min_api": null,
+      "name": "sign",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doSignFor",
+      "line": 171,
+      "max_api": null,
+      "min_api": null,
+      "name": "sign_for",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doSimulate",
+      "line": 172,
+      "max_api": null,
+      "min_api": null,
+      "name": "simulate",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doStop",
+      "line": 173,
+      "max_api": null,
+      "min_api": null,
+      "name": "stop",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doSubmit",
+      "line": 174,
+      "max_api": null,
+      "min_api": null,
+      "name": "submit",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_CURRENT_LEDGER",
+      "handler": "doSubmitMultiSigned",
+      "line": 175,
+      "max_api": null,
+      "min_api": null,
+      "name": "submit_multisigned",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doSubscribe",
+      "line": 198,
+      "max_api": null,
+      "min_api": null,
+      "name": "subscribe",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doTransactionEntry",
+      "line": 179,
+      "max_api": null,
+      "min_api": null,
+      "name": "transaction_entry",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NEEDS_NETWORK_CONNECTION",
+      "handler": "doTxJson",
+      "line": 180,
+      "max_api": null,
+      "min_api": null,
+      "name": "tx",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doTxHistory",
+      "line": 181,
+      "max_api": 1,
+      "min_api": 1,
+      "name": "tx_history",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doTxReduceRelay",
+      "line": 182,
+      "max_api": null,
+      "min_api": null,
+      "name": "tx_reduce_relay",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doUnlList",
+      "line": 183,
+      "max_api": null,
+      "min_api": null,
+      "name": "unl_list",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doUnsubscribe",
+      "line": 199,
+      "max_api": null,
+      "min_api": null,
+      "name": "unsubscribe",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doValidationCreate",
+      "line": 184,
+      "max_api": null,
+      "min_api": null,
+      "name": "validation_create",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doValidatorInfo",
+      "line": 193,
+      "max_api": null,
+      "min_api": null,
+      "name": "validator_info",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doValidatorListSites",
+      "line": 189,
+      "max_api": null,
+      "min_api": null,
+      "name": "validator_list_sites",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doValidatorVotes",
+      "line": 194,
+      "max_api": null,
+      "min_api": null,
+      "name": "validator_votes",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doValidators",
+      "line": 188,
+      "max_api": null,
+      "min_api": null,
+      "name": "validators",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doVaultInfo",
+      "line": 195,
+      "max_api": null,
+      "min_api": null,
+      "name": "vault_info",
+      "registration": "handlerArray",
+      "role": "USER",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "VersionHandler",
+      "line": 49,
+      "max_api": null,
+      "min_api": null,
+      "name": "version",
+      "registration": "addHandler",
+      "role": "USER",
+      "source": "src/xrpld/rpc/handlers/Version.h"
+    },
+    {
+      "condition": "NO_CONDITION",
+      "handler": "doWalletPropose",
+      "line": 196,
+      "max_api": null,
+      "min_api": null,
+      "name": "wallet_propose",
+      "registration": "handlerArray",
+      "role": "ADMIN",
+      "source": "src/xrpld/rpc/detail/Handler.cpp"
+    }
+  ],
+  "tm_messages": [
+    {
+      "line": 69,
+      "name": "TMCluster"
+    },
+    {
+      "line": 53,
+      "name": "TMClusterNode"
+    },
+    {
+      "line": 200,
+      "name": "TMEndpoints"
+    },
+    {
+      "line": 267,
+      "name": "TMGetLedger"
+    },
+    {
+      "line": 225,
+      "name": "TMGetObjectByHash"
+    },
+    {
+      "line": 160,
+      "name": "TMHaveTransactionSet"
+    },
+    {
+      "line": 341,
+      "name": "TMHaveTransactions"
+    },
+    {
+      "line": 217,
+      "name": "TMIndexedObject"
+    },
+    {
+      "line": 284,
+      "name": "TMLedgerData"
+    },
+    {
+      "line": 245,
+      "name": "TMLedgerNode"
+    },
+    {
+      "line": 75,
+      "name": "TMLink"
+    },
+    {
+      "line": 62,
+      "name": "TMLoadSource"
+    },
+    {
+      "line": 38,
+      "name": "TMManifest"
+    },
+    {
+      "line": 43,
+      "name": "TMManifests"
+    },
+    {
+      "line": 293,
+      "name": "TMPing"
+    },
+    {
+      "line": 315,
+      "name": "TMProofPathRequest"
+    },
+    {
+      "line": 321,
+      "name": "TMProofPathResponse"
+    },
+    {
+      "line": 137,
+      "name": "TMProposeSet"
+    },
+    {
+      "line": 80,
+      "name": "TMPublicKey"
+    },
+    {
+      "line": 330,
+      "name": "TMReplayDeltaRequest"
+    },
+    {
+      "line": 334,
+      "name": "TMReplayDeltaResponse"
+    },
+    {
+      "line": 304,
+      "name": "TMSquelch"
+    },
+    {
+      "line": 125,
+      "name": "TMStatusChange"
+    },
+    {
+      "line": 99,
+      "name": "TMTransaction"
+    },
+    {
+      "line": 106,
+      "name": "TMTransactions"
+    },
+    {
+      "line": 188,
+      "name": "TMValidation"
+    },
+    {
+      "line": 166,
+      "name": "TMValidatorList"
+    },
+    {
+      "line": 181,
+      "name": "TMValidatorListCollection"
+    }
+  ]
+}
